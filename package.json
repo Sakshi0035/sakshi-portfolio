@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
+    "dev": "npm run build && node scripts/serve-dist.mjs",
+    "start": "npm run build && node scripts/serve-dist.mjs",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1",
+    "preview": "node scripts/serve-dist.mjs",
     "serve": "node scripts/serve-dist.mjs"
   },
   "dependencies": {
