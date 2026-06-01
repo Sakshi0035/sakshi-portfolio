@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "npm run build && node scripts/serve-dist.mjs",
     "start": "npm run build && node scripts/serve-dist.mjs",
-    "build": "vite build",
+    "build": "vite build --base=./",
     "preview": "node scripts/serve-dist.mjs",
     "serve": "node scripts/serve-dist.mjs"
   },
